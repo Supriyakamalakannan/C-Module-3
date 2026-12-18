@@ -19,9 +19,11 @@ To create a C program that reads `n` integers into an array and determines if th
 7. Return `0` to indicate successful execution.
 
 ## 🧾 Program
-Add Code Here
+<img width="1262" height="162" alt="Screenshot 2026-12-18 134623" src="https://github.com/user-attachments/assets/ea8400fa-ddea-4464-a900-1caa68a67f18" />
+
 
 ## Sample Output
+<img width="1270" height="390" alt="Screenshot 2026-12-18 134630" src="https://github.com/user-attachments/assets/1580d794-b14d-442c-9e13-60b007591fd6" />
 
 ## Result
 
